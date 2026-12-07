@@ -33,9 +33,9 @@ export default function Footer() {
       <div className="container">
         <div className="footer-grid">
           <div className="footer-brand">
-            <a className="brand-logo" href="/">
-              <i className="fa-solid fa-indian-rupee-sign" aria-hidden="true"></i>
-              Payroll<span>Pro</span>
+            <a className="brand-logo" href="/" aria-label="PayrollPro home">
+              <img src="/payroll%20logo.svg" alt="PayrollPro" />
+              <strong aria-hidden="true">PayrollPro</strong>
             </a>
             <p>The all-in-one payroll management platform for modern, growing businesses.</p>
             <div className="social-list mt-3">

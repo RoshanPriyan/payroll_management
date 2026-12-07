@@ -179,13 +179,27 @@ body {
 .landing-page .brand-logo {
   display: inline-flex;
   align-items: center;
-  gap: 0.3rem;
   color: var(--secondary) !important;
   font-size: 1.5rem;
   font-weight: 800;
   letter-spacing: -0.5px;
   text-decoration: none;
   white-space: nowrap;
+}
+
+.landing-page .brand-logo img {
+  display: block;
+  width: auto;
+  height: 42px;
+  max-width: 210px;
+  object-fit: contain;
+}
+
+.landing-page .brand-logo strong {
+  color: var(--secondary);
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
 }
 
 .landing-page .brand-logo span {
@@ -885,6 +899,14 @@ body {
 .landing-page footer .brand-logo {
   margin-bottom: 1rem;
   color: #fff !important;
+}
+
+.landing-page footer .brand-logo img {
+  height: 46px;
+}
+
+.landing-page footer .brand-logo strong {
+  color: #fff;
 }
 
 .landing-page footer .brand-logo span {

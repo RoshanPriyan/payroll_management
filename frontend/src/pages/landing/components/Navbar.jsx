@@ -19,9 +19,9 @@ export default function Navbar({ theme, onToggleTheme, onOpenModal }) {
   return (
     <nav className={`navbar-custom ${isScrolled ? 'scrolled' : ''}`} id="mainNav">
       <div className="container nav-container">
-        <a href="#" className="brand-logo">
-          <i className="fa-solid fa-indian-rupee-sign"></i>
-          Payroll<span>Pro</span>
+        <a href="#" className="brand-logo" aria-label="PayrollPro home">
+          <img src="/payroll%20logo.svg" alt="PayrollPro" />
+          <strong aria-hidden="true">PayrollPro</strong>
         </a>
 
         <button
