@@ -22,11 +22,13 @@ import WorkerListPage from '../pages/workers/WorkerListPage.jsx';
 import ProtectedRoute from './ProtectedRoute.jsx';
 import ActivateAccount from '../pages/ActivateAccount.jsx';
 import ResendActivationPage from '../pages/ResendActivationPage.jsx';
+import HoneyNutsPage from '../pages/landing/HoneyNutsPage.jsx';
 
 export default function AppRoutes() {
   return (
     <Routes>
       <Route path="/" element={<LandingPage />} />
+      <Route path="/honeynuts" element={<HoneyNutsPage />} />
       <Route path="/login" element={<Login />} />
       <Route path="/activate" element={<ActivateAccount />} />
       <Route path="/resend-activation" element={<ResendActivationPage />} />
